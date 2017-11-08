@@ -7,5 +7,5 @@
 # Servers
 | Type          | Link           | Database  |
 | ------------- |--------------- | --------- |
-| CI            | https://ncedu-ecomm.herokuapp.com      |  |
+| CI            | https://ncedu-ecomm.herokuapp.com      | mysql://eu-cdbr-west-01.cleardb.com:3306/heroku_4df04f4eb72b468 |
 
