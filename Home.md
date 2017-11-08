@@ -4,4 +4,8 @@
 * [Technical Design](https://drive.google.com/drive/folders/0B_Wl-UOfcM2NYkppSFM4ZzVRYWc)
 * [FDS](https://drive.google.com/drive/folders/0B_Wl-UOfcM2NbnV4ZHkwenlGelU)
 
-***
+# Servers
+| Type          | Link           | Database  |
+| ------------- |--------------- | --------- |
+| CI            | https://ncedu-ecomm.herokuapp.com      |  |
+
